@@ -1,0 +1,35 @@
+.button {
+  cursor: pointer;
+  appearance: none;
+  box-sizing: content-box;
+
+  background: var(--primary);
+  color: var(--text);
+
+  padding: 1rem;
+
+  border: 2px solid var(--text);
+  border-radius: 0.5rem;
+
+  font-weight: 600;
+  font-size: large;
+  text-transform: uppercase;
+
+}
+
+.elevated {
+  box-shadow: var(--primary-dark) inset 0 -4px, var(--text) inset 0 -6px;
+  padding-bottom: 1.25rem;
+}
+
+.button:hover {
+  background: var(--primary-hover);
+}
+.elevated:active {
+  box-shadow: var(--primary-active) inset 0 -2px, var(--text) inset 0 -4px;
+  transform: translateY(2px);
+}
+
+.md {
+  background: red;
+}
